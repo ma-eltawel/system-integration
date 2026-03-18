@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <data>
+        <record id="update_system_data_cron" model="ir.cron">
+            <field name="name">Update System Data</field>
+            <field name="model_id" ref="model_run_cron"/>
+            <field name="state">code</field>
+            <field name="code">model.update_system_data()</field>
+            <field name="interval_number">30</field>
+            <field name="interval_type">minutes</field>
+            <field name="active">True</field>
+        </record>
+    </data>
+</odoo>
